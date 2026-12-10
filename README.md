@@ -1,5 +1,3 @@
-# Professional Overview
-
 # Hello! Thank you for visiting my GitHub profile.
 
 The majority of my professional work—spanning over a decade in corporate R&D, telecommunications, and enterprise digital transformation—is proprietary and subject to non-disclosure agreements. As a result, my largest production platforms, ML anomaly-detection systems, and foundational R&D tools cannot be shared publicly here.
